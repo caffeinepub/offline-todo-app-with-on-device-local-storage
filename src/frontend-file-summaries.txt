@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the todo list interface with header, todo composer, active/completed sections, and footer with proper layout and state management.",
+  "frontend/src/components/todos/TodoComposer.tsx": "Form component for adding new todos with input field and submit button, handles validation and state.",
+  "frontend/src/components/todos/TodoItem.tsx": "Individual todo item component displaying checkbox, title, and delete button with hover effects and completed state styling.",
+  "frontend/src/components/todos/TodoEmptyState.tsx": "Empty state component shown when no todos exist, displays friendly message encouraging user to add first task.",
+  "frontend/src/features/todos/types.ts": "TypeScript type definitions for Todo data structure with id, title, completed status, and timestamp.",
+  "frontend/src/features/todos/storage.ts": "Browser localStorage wrapper providing load, save, and clear operations for persisting todos locally with error handling.",
+  "frontend/src/features/todos/useTodos.ts": "Custom React hook managing todo state and operations (add, toggle, delete, clear completed) with automatic localStorage synchronization.",
+  "frontend/src/index.css": "Global styles with warm earthy OKLCH color palette (terracotta, sage, sand tones) for both light and dark modes, avoiding blue/purple.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom border radius values, shadows, and the warm color system mapped to theme tokens.",
+  "frontend/src/lib/utils.ts": "Utility function for merging Tailwind CSS classes using clsx and tailwind-merge."
+}

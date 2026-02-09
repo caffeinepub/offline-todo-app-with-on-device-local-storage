@@ -1,2 +1,3 @@
-# offline-todo-app-with-on-device-local-storage
-Exported from Caffeine project: Offline Todo App with On-Device Local Storage
+## Offline Todo App with On-Device Local Storage
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

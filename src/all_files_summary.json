@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Empty Motoko actor placeholder.",
+  "feature_evidence.json": "Feature evidence report mapping features to related files and components.",
+  "frontend-file-summaries.txt": "Prewritten summaries of key frontend files for reference.",
+  "frontend/index.css": "Tailwind base and theme variables defining custom OKLCH color system and dark mode.",
+  "frontend/index.html": "Root HTML file mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Main React component rendering header, todo composer, active/completed lists, and footer using useTodos.",
+  "frontend/src/components/todos/TodoComposer.tsx": "Form component for adding todos with input handling and submit button.",
+  "frontend/src/components/todos/TodoEmptyState.tsx": "UI message shown when no todos exist with icons and friendly text.",
+  "frontend/src/components/todos/TodoItem.tsx": "Displays a single todo with checkbox, title, and delete button, supporting toggle and delete actions.",
+  "frontend/src/features/todos/storage.ts": "LocalStorage wrapper for loading, saving, and clearing todos.",
+  "frontend/src/features/todos/types.ts": "TypeScript interface defining the Todo structure.",
+  "frontend/src/features/todos/useTodos.ts": "Custom hook managing todo state, persistence, and CRUD operations.",
+  "frontend/src/hooks/useActor.ts": "Hook creating and caching a backend actor based on Internet Identity, with query invalidation.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Authentication context and hooks for managing Internet Identity login, state, and stored identities.",
+  "frontend/src/index.css": "Tailwind base setup defining extensive CSS custom properties for light and dark themes with global style applies.",
+  "frontend/src/lib/utils.ts": "Exports a utility function that merges conditional class names using clsx and tailwind-merge.",
+  "frontend/src/main.tsx": "Bootstraps the React app with React Query and an Internet Identity provider, importing global styles.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom colors, themes, plugins, and extensions driven by CSS variables.",
+  "project_state.json": "Describes project state for an offline todo app, including features, requirements, and metadata."
+}

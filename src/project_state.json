@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a mobile todo app that stores data locally on the phone (no server required).",
+  "architectural_notes": [
+    "Persist todos locally on-device (offline-first; no backend required)."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-build-a-todo-app-ui-that-allows-users-to-create-view-complete-uncomplete-and-delete-tasks",
+      "title": "Build a Todo app UI that allows users to create, view, complete/uncomplete, and delete tasks.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-persist-todos-to-on-device-local-storage-in-the-frontend-so-the-list-is-available-after-page-reloads-and-while-offline-on-a-phone-browser",
+      "title": "Persist todos to on-device local storage in the frontend so the list is available after page reloads and while offline on a phone browser.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-a-coherent-distinctive-visual-theme-colors-typography-spacing-and-component-styling-and-apply-it-consistently-across-the-todo-app-screens",
+      "title": "Provide a coherent, distinctive visual theme (colors, typography, spacing, and component styling) and apply it consistently across the Todo app screens.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a todo app with tasks stored in the phone's local memory (local storage/offline)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Offline Todo App with On-Device Local Storage",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

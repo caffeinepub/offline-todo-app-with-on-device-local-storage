@@ -1,0 +1,67 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-build-a-todo-app-ui-that-allows-users-to-create-view-complete-uncomplete-and-delete-tasks",
+      "featureTitle": "Build a Todo app UI that allows users to create, view, complete/uncomplete, and delete tasks.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/todos/TodoComposer.tsx",
+        "frontend/src/components/todos/TodoEmptyState.tsx",
+        "frontend/src/components/todos/TodoItem.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-persist-todos-to-on-device-local-storage-in-the-frontend-so-the-list-is-available-after-page-reloads-and-while-offline-on-a-phone-browser",
+      "featureTitle": "Persist todos to on-device local storage in the frontend so the list is available after page reloads and while offline on a phone browser.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/features/todos/storage.ts",
+        "frontend/src/features/todos/types.ts",
+        "frontend/src/features/todos/useTodos.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-provide-a-coherent-distinctive-visual-theme-colors-typography-spacing-and-component-styling-and-apply-it-consistently-across-the-todo-app-screens",
+      "featureTitle": "Provide a coherent, distinctive visual theme (colors, typography, spacing, and component styling) and apply it consistently across the Todo app screens.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

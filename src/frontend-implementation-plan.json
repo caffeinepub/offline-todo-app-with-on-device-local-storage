@@ -1,0 +1,98 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Offline Todo App with On-Device Local Storage",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement a Todo UI to create, list, toggle completed, and delete tasks with a clear empty-state.",
+      "acceptanceCriteria": [
+        "User can add a new todo with a text title",
+        "Todos are listed in a clear, readable layout",
+        "User can toggle a todo as completed and see a visual change (e.g., strikethrough/opacity)",
+        "User can delete a todo",
+        "Empty-state is shown when there are no todos"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the main Todo app screen UI (add form, list, toggle complete/uncomplete, delete) and keep the app single-screen (no extra routes)."
+        },
+        {
+          "path": "frontend/src/components/todos/TodoItem.tsx",
+          "operation": "create",
+          "description": "Create a reusable TodoItem presentational component to render a task row with completed styling and actions (toggle + delete)."
+        },
+        {
+          "path": "frontend/src/components/todos/TodoEmptyState.tsx",
+          "operation": "create",
+          "description": "Create an empty-state component shown when there are no todos (message + prompt to add the first task)."
+        },
+        {
+          "path": "frontend/src/components/todos/TodoComposer.tsx",
+          "operation": "create",
+          "description": "Create an add-todo input + submit UI component with basic validation (non-empty title) and consistent styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Persist todos in on-device browser storage so they survive reloads and remain usable offline without backend calls.",
+      "acceptanceCriteria": [
+        "Todos are saved to browser storage (e.g., localStorage/IndexedDB) without requiring any backend calls",
+        "On app load, previously saved todos are restored automatically",
+        "Refreshing the page does not remove existing todos",
+        "App remains usable without network connectivity (create/complete/delete still works)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/features/todos/storage.ts",
+          "operation": "create",
+          "description": "Implement browser-storage helpers (e.g., localStorage read/write with versioning + safe parsing) for the todo list."
+        },
+        {
+          "path": "frontend/src/features/todos/types.ts",
+          "operation": "create",
+          "description": "Define Todo types (id, title, completed, timestamps if needed) used by UI and storage logic."
+        },
+        {
+          "path": "frontend/src/features/todos/useTodos.ts",
+          "operation": "create",
+          "description": "Create a React hook that owns todo state and exposes actions (add/toggle/delete/clear-completed if desired) while syncing changes to browser storage."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the todo state/actions from the useTodos hook into the UI and ensure initial load restores saved todos before rendering the list."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Apply a consistent non-blue/purple visual theme across the Todo app (colors, typography, spacing, and component styling).",
+      "acceptanceCriteria": [
+        "A single consistent theme is used throughout the app (not default/un-styled)",
+        "Theme is not primarily blue & purple",
+        "Typography, spacing, and button/input styles look intentional and consistent"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add global theme tokens and base styling (background, text, typography scale, spacing defaults). Ensure the primary palette is not primarily blue/purple and is applied consistently."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust/extend Tailwind theme configuration as needed to support the chosen distinctive palette, typography, and spacing scale for consistent app styling."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply the theme consistently in the Todo layout (container, headings, buttons/inputs, list items) using Tailwind classes; keep styling cohesive and intentional."
+        }
+      ]
+    }
+  ]
+}

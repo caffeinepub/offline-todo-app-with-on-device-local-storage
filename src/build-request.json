@@ -1,0 +1,85 @@
+{
+  "kind": "build_request",
+  "title": "Offline Todo App with On-Device Local Storage",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Build a Todo app UI that allows users to create, view, complete/uncomplete, and delete tasks.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "create a todo app which stores in local memory of phone"
+        ]
+      },
+      "acceptanceCriteria": [
+        "User can add a new todo with a text title",
+        "Todos are listed in a clear, readable layout",
+        "User can toggle a todo as completed and see a visual change (e.g., strikethrough/opacity)",
+        "User can delete a todo",
+        "Empty-state is shown when there are no todos"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Persist todos to on-device local storage in the frontend so the list is available after page reloads and while offline on a phone browser.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "stores in local memory of phone"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Todos are saved to browser storage (e.g., localStorage/IndexedDB) without requiring any backend calls",
+        "On app load, previously saved todos are restored automatically",
+        "Refreshing the page does not remove existing todos",
+        "App remains usable without network connectivity (create/complete/delete still works)"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Provide a coherent, distinctive visual theme (colors, typography, spacing, and component styling) and apply it consistently across the Todo app screens.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A single consistent theme is used throughout the app (not default/un-styled)",
+        "Theme is not primarily blue & purple",
+        "Typography, spacing, and button/input styles look intentional and consistent"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (compose existing UI components instead).",
+    "Do not edit files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, or frontend/src/main.tsx."
+  ],
+  "nonGoals": [
+    "User accounts or authentication (including Internet Identity)",
+    "Syncing todos across devices",
+    "Server-side persistence or external databases",
+    "Real-time collaboration or sharing"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
